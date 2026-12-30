@@ -12,7 +12,7 @@ const coins = [
   { 
     symbol: "BTC", 
     name: "Bitcoin",
-    address: "bc1qtm72dhtckhxgqf2pq58yg6l6pvpsr6fyw4mklp",
+    address: "bc1qgzrc6ek53czc5jg5gj9kca3lscunj5v7tfq4p4",
     icon: "/images/coins/bitcoin.svg",
     coingeckoId: "bitcoin",
     network: "bitcoin",
@@ -20,7 +20,7 @@ const coins = [
   { 
     symbol: "ETH", 
     name: "Ethereum",
-    address: "0xf08C039ECfFea6545fac33Da1A55803CFC4f5149",
+    address: "0xfc9a5dBb2c39056a7a3797d706B6CB5cd81461BA",
     icon: "/images/coins/ethereum.svg",
     coingeckoId: "ethereum",
     network: "ethereum",
@@ -28,7 +28,7 @@ const coins = [
   { 
     symbol: "USDT", 
     name: "Tether",
-    address: "TZCWqBHrHaw1wFdBpqfsZ7xN29EQEt1rjt",
+    address: "TPh8eHpu3hgUfWmYL4Xgfg6QTzoxEThY8T",
     icon: "/images/coins/usdt.svg",
     coingeckoId: "tether",
     network: "trc20",
@@ -36,7 +36,7 @@ const coins = [
   { 
     symbol: "BNB", 
     name: "Binance Coin",
-    address: "0xf08C039ECfFea6545fac33Da1A55803CFC4f5149",
+    address: "0xfc9a5dBb2c39056a7a3797d706B6CB5cd81461BA",
     icon: "/images/coins/binance.svg",
     coingeckoId: "binancecoin",
     network: "binance-smart-chain",
